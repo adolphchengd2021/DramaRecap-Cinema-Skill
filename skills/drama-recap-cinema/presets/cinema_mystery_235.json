@@ -1,0 +1,93 @@
+{
+  "preset_name": "cinema_mystery_235",
+  "description": "Default 2.35:1 cinematic letterbox for drama recaps with burned-in source subtitles/watermarks (e.g., 1080p 180-deg rotated or subbed rips). Crisp white narrator subtitles + champagne-gold italic original dialogue subtitles placed cleanly inside the bottom black bar.",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "flip_180": true,
+    "hflip": false,
+    "crop_scale_zoom": 1.0,
+    "cas_strength": 0.22,
+    "letterbox": {
+      "enabled": true,
+      "top_px": 136,
+      "bottom_px": 136,
+      "color": "black"
+    },
+    "crf": 18,
+    "clip_crf": 15,
+    "preset_x264": "medium",
+    "clip_preset_x264": "medium",
+    "profile": "high",
+    "level": "4.1"
+  },
+  "audio": {
+    "sample_rate": 48000,
+    "aac_bitrate": "192k",
+    "target_lufs": -14.0,
+    "limiter_linear_limit": 0.75,
+    "limiter_attack_ms": 4,
+    "limiter_release_ms": 60,
+    "bgm_bed_dbfs": -38.2,
+    "act_crossfade_s": 1.4,
+    "duck_fade_out_s": 0.42,
+    "duck_fade_in_s": 0.46,
+    "orig_min_gain": 0.85,
+    "orig_max_gain": 1.88,
+    "orig_edge_fade_in_s": 0.045,
+    "orig_edge_fade_out_s": 0.06,
+    "vo_edge_fade_in_s": 0.015,
+    "vo_edge_fade_out_s": 0.025
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voice_id": "nPczCjzI2devNBz1zQrb",
+    "voice_name": "Brian",
+    "model_id": "eleven_multilingual_v2",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.78,
+      "style": 0.25,
+      "use_speaker_boost": true
+    },
+    "rate_limit_s": 0.6
+  },
+  "subtitles": {
+    "max_line_chars": 48,
+    "min_cue_dur_s": 0.35,
+    "merge_gap_s": 0.35,
+    "narrator": {
+      "font_name": "Segoe UI",
+      "font_size": 44,
+      "primary_colour": "&H00F5F5F5",
+      "outline_colour": "&H00000000",
+      "back_colour": "&H80000000",
+      "bold": -1,
+      "italic": 0,
+      "spacing": 0.4,
+      "outline": 1.6,
+      "shadow": 1.0,
+      "alignment": 2,
+      "margin_l": 80,
+      "margin_r": 80,
+      "margin_v": 22
+    },
+    "dialogue": {
+      "font_name": "Georgia",
+      "font_size": 48,
+      "primary_colour": "&H00A2E4FA",
+      "outline_colour": "&H00000000",
+      "back_colour": "&H80000000",
+      "bold": 0,
+      "italic": -1,
+      "spacing": 0.4,
+      "outline": 1.6,
+      "shadow": 1.0,
+      "alignment": 2,
+      "margin_l": 80,
+      "margin_r": 80,
+      "margin_v": 38
+    }
+  }
+}

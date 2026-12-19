@@ -1,0 +1,175 @@
+{
+  "project_name": "example_drama_ep01",
+  "project_title_en": "4 Deadly Clues You Missed in Example Drama Ep.1",
+  "project_title_zh": "《示例剧集》第一集埋下的 4 个致命伏笔",
+  "alt_titles_en": [
+    "Why Everyone Misread the Opening Scene | Example Drama Ep.1",
+    "The Hidden Twist Behind Episode One | Example Drama Recap"
+  ],
+  "preset": "cinema_mystery_235",
+  "preset_overrides": {},
+  "source_video": "01_source/episode_01.mp4",
+  "output_video_name": "example_ep01_final.mp4",
+  "output_review_srt_name": "example_ep01_review_zh.srt",
+  "output_hook_video_name": "example_ep01_hook.mp4",
+  "output_hook_srt_name": "example_ep01_hook_zh.srt",
+  "description_summary_en": "Four hidden clues planted in Episode 1 — broken down with original key scenes and mystery commentary.",
+  "bgm_tracks": {
+    "BGM_SUSPENSE": {
+      "path": "01_source/bgm_suspense.mp3",
+      "credit": "\"Suspense Track Name\" — Artist Name (YouTube Audio Library)"
+    },
+    "BGM_DARK": {
+      "path": "01_source/bgm_dark.mp3",
+      "credit": "\"Dark Track Name\" by Artist — CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)"
+    },
+    "BGM_FATE": {
+      "path": "01_source/bgm_fate.mp3",
+      "credit": "\"Fate Track Name\" by Artist — CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)"
+    }
+  },
+  "sfx_tracks": {
+    "RUMBLE": {
+      "path": "01_source/sfx_rumble.mp3",
+      "credit": "Sub-bass rumble (CC0 1.0)"
+    },
+    "RISER": {
+      "path": "01_source/sfx_riser.mp3",
+      "credit": "Reverse cymbal riser (CC0 1.0)"
+    },
+    "THUD": {
+      "path": "01_source/sfx_thud.mp3",
+      "credit": "Bassy impact thud (CC0 1.0)"
+    }
+  },
+  "acts": [
+    {
+      "act": "Hook",
+      "is_hook": true,
+      "chapter_title": "Hook: The Impossible Opening",
+      "bgm": "BGM_SUSPENSE",
+      "bgm_offset_s": 0.0,
+      "blocks": [
+        {
+          "type": "vo",
+          "id": "hook_vo_01",
+          "pre_pad": 0.4,
+          "post_pad": 0.35,
+          "text": "The safest fortress in the kingdom was sealed shut. Yet somehow, an unseen threat slipped right past every guard.",
+          "clauses": [
+            {
+              "en": "The safest fortress in the kingdom\nwas sealed shut.",
+              "zh": "王国最森严的堡垒本该密不透风。",
+              "needle": "The safest fortress in the kingdom was sealed shut."
+            },
+            {
+              "en": "Yet somehow, an unseen threat\nslipped right past every guard.",
+              "zh": "可某种看不见的威胁，却悄悄穿过所有守卫。",
+              "needle": "Yet somehow, an unseen threat slipped right past every guard."
+            }
+          ],
+          "broll": [12.0, 24.5],
+          "sfx": [
+            {"key": "RUMBLE", "offset_s": 2.8, "gain": 0.11, "dur_cap_s": 2.2}
+          ]
+        },
+        {
+          "type": "orig",
+          "id": "hook_orig_01",
+          "pre_sfx": {"key": "RISER", "lead_s": 1.3, "gain": 0.08},
+          "clips": [
+            {
+              "src_start": 120.0,
+              "src_end": 125.0,
+              "cues": [
+                {
+                  "rel_start": 0.4,
+                  "rel_end": 4.6,
+                  "en": "“Do you still think this was an accident?”",
+                  "zh": "[神秘角色] 「你真的以为这只是场意外吗？」"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "vo",
+          "id": "hook_vo_02",
+          "pre_pad": 0.35,
+          "post_pad": 0.45,
+          "fade_out_s": 0.4,
+          "pre_sfx": {"key": "THUD", "lead_s": 0.06, "gain": 0.16},
+          "text": "What looked like chance had already planted four deadly clues.",
+          "clauses": [
+            {
+              "en": "What looked like chance had already\nplanted four deadly clues.",
+              "zh": "看似巧合的一切，其实早已埋下四个致命伏笔。",
+              "needle": "What looked like chance had already planted four deadly clues."
+            }
+          ],
+          "broll": [180.0, 210.0]
+        }
+      ]
+    },
+    {
+      "act": "Act 1",
+      "chapter_title": "Act 1: Clue #1 — The Silent Crack",
+      "bgm": "BGM_DARK",
+      "bgm_offset_s": 20.0,
+      "blocks": [
+        {
+          "type": "vo",
+          "id": "vo_01",
+          "pre_pad": 0.4,
+          "post_pad": 0.35,
+          "fade_in_s": 0.35,
+          "text": "Behind closed palace doors, the first crack appears long before anyone notices the storm.",
+          "clauses": [
+            {
+              "en": "Behind closed palace doors,\nthe first crack appears early.",
+              "zh": "高墙之内，第一道裂痕其实早已悄然出现。",
+              "needle": "Behind closed palace doors, the first crack appears long before anyone notices the storm."
+            }
+          ],
+          "broll": [300.0, 320.0]
+        },
+        {
+          "type": "orig",
+          "id": "orig_01",
+          "clips": [
+            {
+              "src_start": 350.0,
+              "src_end": 358.0,
+              "cues": [
+                {
+                  "rel_start": 0.5,
+                  "rel_end": 7.5,
+                  "en": "“If only we had more time.”",
+                  "zh": "[主角] 「……如果当初我们还有时间就好了。」"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "vo",
+          "id": "vo_02",
+          "bgm_override": "BGM_FATE",
+          "bgm_override_offset_s": 10.0,
+          "pre_pad": 0.35,
+          "post_pad": 1.2,
+          "fade_out_s": 0.8,
+          "text": "Subscribe for Episode Two, when the truth finally comes to light.",
+          "clauses": [
+            {
+              "en": "Subscribe for Episode Two,\nwhen the truth comes to light.",
+              "zh": "订阅追更第二集，看真相彻底浮出水面。",
+              "needle": "Subscribe for Episode Two, when the truth finally comes to light."
+            }
+          ],
+          "broll": [410.0, 425.0]
+        }
+      ]
+    }
+  ]
+}

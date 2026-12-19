@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "drama-recap-cinema"
+version = "1.0.0"
+description = "16:9 / 2.35:1 Cinematic Drama Recap Engine & Portable Agent Skill (ElevenLabs Timestamps + 3-Act BGM Ducking + Dual Subtitles + Automated QA)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = [
+  "numpy>=1.24.0",
+  "Pillow>=10.0.0",
+  "imageio-ffmpeg>=0.5.1",
+]
+
+[project.optional-dependencies]
+ai = [
+  "openai-whisper>=20240930",
+]
+
+[project.scripts]
+drama-recap-tools = "drama_recap_cinema.scripts.tools:main"
+drama-recap-vo = "drama_recap_cinema.scripts.synth_vo:main"
+drama-recap-render = "drama_recap_cinema.scripts.render:main"
+
+[tool.setuptools]
+packages = ["drama_recap_cinema", "drama_recap_cinema.scripts"]
+include-package-data = false
+
+[tool.setuptools.package-dir]
+drama_recap_cinema = "skills/drama-recap-cinema"
+"drama_recap_cinema.scripts" = "skills/drama-recap-cinema/scripts"
+
+[tool.setuptools.package-data]
+drama_recap_cinema = [
+  "*.md",
+  "*.txt",
+  "presets/*.json",
+  "examples/*.json",
+  "references/*",
+]

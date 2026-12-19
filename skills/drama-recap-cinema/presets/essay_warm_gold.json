@@ -1,0 +1,93 @@
+{
+  "preset_name": "essay_warm_gold",
+  "description": "Deep video-essay preset (Angle B style): slightly wider 120px cinema matte bars, softer warm ivory serif subtitles, gentler BGM bed (-40 dBFS) and calmer ElevenLabs delivery for analytical commentary.",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "flip_180": false,
+    "hflip": false,
+    "crop_scale_zoom": 1.0,
+    "cas_strength": 0.16,
+    "letterbox": {
+      "enabled": true,
+      "top_px": 120,
+      "bottom_px": 120,
+      "color": "black"
+    },
+    "crf": 18,
+    "clip_crf": 15,
+    "preset_x264": "medium",
+    "clip_preset_x264": "medium",
+    "profile": "high",
+    "level": "4.1"
+  },
+  "audio": {
+    "sample_rate": 48000,
+    "aac_bitrate": "192k",
+    "target_lufs": -14.0,
+    "limiter_linear_limit": 0.75,
+    "limiter_attack_ms": 5,
+    "limiter_release_ms": 75,
+    "bgm_bed_dbfs": -40.0,
+    "act_crossfade_s": 1.8,
+    "duck_fade_out_s": 0.5,
+    "duck_fade_in_s": 0.55,
+    "orig_min_gain": 0.85,
+    "orig_max_gain": 1.8,
+    "orig_edge_fade_in_s": 0.05,
+    "orig_edge_fade_out_s": 0.07,
+    "vo_edge_fade_in_s": 0.02,
+    "vo_edge_fade_out_s": 0.03
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voice_id": "nPczCjzI2devNBz1zQrb",
+    "voice_name": "Brian",
+    "model_id": "eleven_multilingual_v2",
+    "voice_settings": {
+      "stability": 0.58,
+      "similarity_boost": 0.8,
+      "style": 0.18,
+      "use_speaker_boost": true
+    },
+    "rate_limit_s": 0.6
+  },
+  "subtitles": {
+    "max_line_chars": 50,
+    "min_cue_dur_s": 0.35,
+    "merge_gap_s": 0.38,
+    "narrator": {
+      "font_name": "Georgia",
+      "font_size": 42,
+      "primary_colour": "&H00EAEFF5",
+      "outline_colour": "&H00000000",
+      "back_colour": "&H80000000",
+      "bold": 0,
+      "italic": 0,
+      "spacing": 0.5,
+      "outline": 1.4,
+      "shadow": 0.8,
+      "alignment": 2,
+      "margin_l": 90,
+      "margin_r": 90,
+      "margin_v": 22
+    },
+    "dialogue": {
+      "font_name": "Georgia",
+      "font_size": 46,
+      "primary_colour": "&H008CD8F8",
+      "outline_colour": "&H00000000",
+      "back_colour": "&H80000000",
+      "bold": 0,
+      "italic": -1,
+      "spacing": 0.5,
+      "outline": 1.4,
+      "shadow": 0.8,
+      "alignment": 2,
+      "margin_l": 90,
+      "margin_r": 90,
+      "margin_v": 34
+    }
+  }
+}

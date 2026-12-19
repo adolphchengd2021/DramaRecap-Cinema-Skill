@@ -1,0 +1,6 @@
+numpy>=1.24.0
+Pillow>=10.0.0
+imageio-ffmpeg>=0.5.1
+
+# Optional: local word-level original dialogue timestamp pinning
+# pip install openai-whisper
